@@ -1,0 +1,16 @@
+# Gizli ayarlar (API anahtarı, e-posta şifresi) - ASLA yüklenmez
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Yerel veritabanları (çalışınca otomatik oluşur)
+chroma_db/
+*.sqlite3
+data/indirilen/
+
+# Editör / araç ayarları
+.claude/
+*.log

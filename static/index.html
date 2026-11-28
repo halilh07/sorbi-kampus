@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<!--
+  Sorbi Kampüs - UYGULAMA KABUĞU
+  Telefonda: tam ekran + alt menü. Bilgisayarda (md ve üstü): solda menü, geniş içerik.
+  Ekranlar (id="v-..."): giris · dogrula · ana · sohbet · araclar (öğrenci) · durum (akademisyen)
+                         · hocalar · panel (personel) · ayarlar
+  Davranışların hepsi static/app.js içinde. Ana sayfa butonları: app.js → KATEGORILER
+-->
+<html lang="tr" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#020617" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <link rel="manifest" href="/static/manifest.json" />
+  <link rel="icon" href="/static/icon.svg" type="image/svg+xml" />
+  <title>Sorbi Kampüs</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { background: radial-gradient(1200px 600px at 30% -10%, #1e1b4b 0%, #020617 55%) fixed; }
+    .scroll-ince::-webkit-scrollbar { width: 8px; height: 6px; } .scroll-ince::-webkit-scrollbar-thumb { background: #334155; border-radius: 9px; }
+    .bubble p + p { margin-top: .55rem; }
+    .bubble ul, .bubble ol { padding-left: 1.25rem; margin: .35rem 0; } .bubble ul { list-style: disc; } .bubble ol { list-style: decimal; }
+    .bubble li + li { margin-top: .2rem; }
+    .dots span { animation: blink 1.4s infinite both; } .dots span:nth-child(2) { animation-delay: .2s; } .dots span:nth-child(3) { animation-delay: .4s; }
+    @keyframes blink { 0%, 80%, 100% { opacity: .2 } 40% { opacity: 1 } }
+    .gizli { display: none !important; }
+    input, select, textarea { color-scheme: dark; }
+    .girdi { width: 100%; border-radius: 1rem; background: #0f172a; border: 1px solid #334155; padding: .75rem 1rem; }
+    .girdi:focus { outline: none; box-shadow: 0 0 0 2px #8b5cf6; }
+    .girdi-k { width: 100%; border-radius: .75rem; background: #020617; border: 1px solid #334155; padding: .6rem .75rem; font-size: .875rem; }
+    .girdi-k:focus { outline: none; box-shadow: 0 0 0 2px #f59e0b; }
+    .kart { border-radius: 1rem; background: #0f172a; border: 1px solid #1e293b; padding: 1rem; }
+    .icerik { width: 100%; max-width: 64rem; margin-left: auto; margin-right: auto; }
+    .dar { width: 100%; max-width: 46rem; margin-left: auto; margin-right: auto; }
+  </style>
+</head>
+<body class="text-slate-100 antialiased">
+<div id="kabuk" class="h-[100dvh] flex overflow-hidden">
+
+  <!-- ============ MASAÜSTÜ YAN MENÜ ============ -->
+  <aside id="yan-menu" class="gizli hidden md:flex w-64 lg:w-72 shrink-0 flex-col border-r border-slate-800/80 bg-slate-950/70 backdrop-blur px-4 py-6">
+    <div class="flex items-center gap-3 px-2">
+      <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-violet-500 via-fuchsia-500 to-orange-400 grid place-items-center text-xl">💬</div>
+      <div><p class="text-xl font-black leading-none">Sor bi'<span class="text-fuchsia-400">.</span></p><p class="text-xs text-slate-500">Sorbi Kampüs</p></div>
+    </div>
+    <nav id="yan-butonlar" class="mt-8 flex flex-col gap-1"></nav>
+    <button id="yan-yeni" class="mt-4 rounded-2xl py-3 font-bold bg-gradient-to-r from-violet-500 to-fuchsia-500 hover:brightness-110">+ Yeni soru</button>
+    <div class="flex-1"></div>
+    <div id="yan-kullanici" class="kart p-3 text-sm"></div>
+  </aside>
+
+  <!-- ============ ANA ALAN ============ -->
+  <main id="uygulama" class="relative flex-1 flex flex-col min-w-0 overflow-hidden">
+
+    <!-- ============ GİRİŞ / KAYIT / ŞİFRE ============ -->
+    <section id="v-giris" class="flex-1 overflow-y-auto scroll-ince">
+      <div class="min-h-full md:grid md:grid-cols-2">
+        <div class="hidden md:flex flex-col justify-center p-12 lg:p-20 bg-gradient-to-br from-violet-700/40 via-fuchsia-700/20 to-transparent border-r border-slate-800/60">
+          <div class="w-20 h-20 rounded-3xl bg-gradient-to-br from-violet-500 via-fuchsia-500 to-orange-400 grid place-items-center text-4xl shadow-2xl shadow-fuchsia-900/50">💬</div>
+          <h1 class="mt-6 text-6xl font-black tracking-tight">Sor bi'<span class="text-fuchsia-400">.</span></h1>
+          <p class="mt-3 text-xl text-slate-300">Kampüste aklına takılan her şey, tek yerde.</p>
+          <ul class="mt-8 space-y-3 text-slate-300">
+            <li>📜 Üniversitenin yönetmeliği, sade Türkçe ile</li>
+            <li>☕ Kampüsteki kafeler, yemekhane, kütüphane saatleri</li>
+            <li>🏥 Kampüs çevresi: en yakın hastane, eczane, yurt, ulaşım</li>
+            <li>🧑‍🏫 Hocam nerede? Devamsızlık takibi, ortalama hesaplama</li>
+            <li>🏛️ Türkiye'deki 212 üniversitede çalışır</li>
+          </ul>
+        </div>
+        <div class="flex flex-col justify-center px-6 py-10 md:px-12 lg:px-20">
+          <div class="w-full max-w-md mx-auto">
+            <div class="text-center mb-8 md:hidden">
+              <div class="mx-auto w-20 h-20 rounded-3xl bg-gradient-to-br from-violet-500 via-fuchsia-500 to-orange-400 grid place-items-center text-4xl shadow-lg shadow-fuchsia-900/40">💬</div>
+              <h1 class="mt-4 text-4xl font-black tracking-tight">Sor bi'<span class="text-fuchsia-400">.</span></h1>
+              <p class="text-slate-400 mt-1">Sorbi Kampüs · Kampüste aklına takılan her şey.</p>
+            </div>
+            <div id="giris-sekmeler" class="grid grid-cols-2 p-1 rounded-2xl bg-slate-900 border border-slate-800 mb-6">
+              <button id="sekme-giris" class="py-2.5 rounded-xl font-semibold">Giriş Yap</button>
+              <button id="sekme-kayit" class="py-2.5 rounded-xl font-semibold">Kayıt Ol</button>
+            </div>
+            <form id="form-giris" class="space-y-4">
+              <label class="block"><span class="text-sm text-slate-400">E-posta</span>
+                <input name="eposta" type="email" required autocomplete="email" placeholder="ornek@ogr.edu.tr" class="girdi mt-1" /></label>
+              <label class="block"><span class="text-sm text-slate-400">Şifre</span>
+                <input name="sifre" type="password" required autocomplete="current-password" placeholder="••••••" class="girdi mt-1" /></label>
+              <button class="w-full rounded-2xl py-3.5 font-bold bg-gradient-to-r from-violet-500 to-fuchsia-500 hover:brightness-110 active:scale-[.99] transition shadow-lg shadow-fuchsia-900/30">Giriş Yap</button>
+              <button type="button" id="sifremi-unuttum" class="w-full text-sm text-violet-300 hover:underline">Şifremi unuttum</button>
+            </form>
+            <form id="form-kayit" class="space-y-4 gizli">
+              <label class="block"><span class="text-sm text-slate-400">Ad Soyad</span>
+                <input name="ad" required maxlength="80" autocomplete="name" placeholder="Adın Soyadın" class="girdi mt-1" /></label>
+              <label class="block"><span class="text-sm text-slate-400">E-posta <span class="text-slate-500">(doğrulama kodu gönderilecek)</span></span>
+                <input name="eposta" type="email" required maxlength="120" autocomplete="email" placeholder="ornek@ogr.edu.tr" class="girdi mt-1" />
+                <span id="eposta-ipucu" class="block text-xs mt-1"></span></label>
+              <label class="block"><span class="text-sm text-slate-400">Şifre <span class="text-slate-500">(en az 6 karakter)</span></span>
+                <input name="sifre" type="password" required minlength="6" autocomplete="new-password" placeholder="••••••" class="girdi mt-1" /></label>
+              <label class="block"><span class="text-sm text-slate-400">Üniversite</span>
+                <input name="universite" list="uni-liste" required autocomplete="off" placeholder="Yazmaya başla, listeden seç..." class="girdi mt-1" /></label>
+              <div><span class="text-sm text-slate-400">Alanın</span>
+                <div class="rol-secici mt-1 grid grid-cols-3 gap-2" data-form="kayit"></div></div>
+              <p id="kayit-rol-ipucu" class="text-xs text-slate-400"></p>
+              <label id="kayit-kod-alani" class="block gizli"><span class="text-sm text-slate-400">Kurum doğrulama kodu</span>
+                <input name="kod" autocomplete="off" placeholder="ör. PAM-7K3M9Q" class="girdi mt-1 uppercase tracking-widest" /></label>
+              <button class="w-full rounded-2xl py-3.5 font-bold bg-gradient-to-r from-emerald-500 to-cyan-500 hover:brightness-110 active:scale-[.99] transition shadow-lg shadow-cyan-900/30">Hesabımı Oluştur</button>
+            </form>
+            <div id="form-sifre" class="space-y-4 gizli">
+              <p class="text-lg font-bold">🔑 Şifre sıfırlama</p>
+              <p class="text-sm text-slate-400">E-postana 6 haneli bir kod göndereceğiz.</p>
+              <input id="sifre-eposta" type="email" placeholder="E-posta adresin" class="girdi" />
+              <button id="sifre-kod-gonder" type="button" class="w-full rounded-2xl py-3 font-bold bg-gradient-to-r from-violet-500 to-fuchsia-500">Kod Gönder</button>
+              <div id="sifre-adim2" class="space-y-3 gizli">
+                <input id="sifre-kod" inputmode="numeric" maxlength="6" placeholder="6 haneli kod" class="girdi text-center text-2xl tracking-[.5em] font-black" />
+                <input id="sifre-yeni" type="password" minlength="6" placeholder="Yeni şifre (en az 6 karakter)" class="girdi" />
+                <button id="sifre-kaydet" type="button" class="w-full rounded-2xl py-3 font-bold bg-gradient-to-r from-emerald-500 to-cyan-500">Şifremi Yenile</button>
+              </div>
+              <button id="sifre-geri" type="button" class="w-full text-sm text-slate-400 hover:underline">← Girişe dön</button>
+            </div>
+            <div id="gelistirici-kutu-giris" class="gizli mt-4 rounded-2xl border border-amber-500/40 bg-amber-500/10 p-3 text-sm text-amber-200"></div>
+            <p id="giris-hata" class="mt-4 text-center text-rose-400 text-sm"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ E-POSTA DOĞRULAMA ============ -->
+    <section id="v-dogrula" class="flex-1 overflow-y-auto scroll-ince gizli">
+      <div class="min-h-full flex items-center justify-center px-6 py-10">
+        <div class="w-full max-w-md text-center">
+          <div class="mx-auto w-20 h-20 rounded-3xl bg-gradient-to-br from-emerald-500 to-cyan-500 grid place-items-center text-4xl">✉️</div>
+          <h2 class="mt-5 text-3xl font-black">E-postanı doğrula</h2>
+          <p class="mt-2 text-slate-400"><b id="dogrula-eposta" class="text-slate-200"></b> adresine 6 haneli bir kod gönderdik. Gelen kutunu (ve spam klasörünü) kontrol et.</p>
+          <div id="gelistirici-kutu" class="gizli mt-4 rounded-2xl border border-amber-500/40 bg-amber-500/10 p-3 text-sm text-amber-200 text-left"></div>
+          <form id="form-dogrula" class="mt-6 space-y-3">
+            <input id="dogrula-kod" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="••••••" class="girdi text-center text-3xl tracking-[.6em] font-black" />
+            <button class="w-full rounded-2xl py-3.5 font-bold bg-gradient-to-r from-emerald-500 to-cyan-500 hover:brightness-110">Doğrula</button>
+          </form>
+          <p id="dogrula-hata" class="mt-3 text-sm text-rose-400"></p>
+          <div class="mt-4 flex justify-center gap-4 text-sm">
+            <button id="dogrula-tekrar" class="text-violet-300 hover:underline">Kodu tekrar gönder</button>
+            <button id="dogrula-cikis" class="text-slate-400 hover:underline">Çıkış yap</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ANA SAYFA ============ -->
+    <section id="v-ana" class="flex-1 overflow-y-auto scroll-ince gizli">
+      <div class="icerik px-5 md:px-10 pt-6 md:pt-10 pb-28 md:pb-12">
+        <div class="flex items-start justify-between gap-2">
+          <div class="min-w-0">
+            <p class="text-slate-400 text-sm md:text-base">Merhaba 👋</p>
+            <h2 id="ana-ad" class="text-2xl md:text-4xl font-extrabold truncate"></h2>
+            <p id="ana-uni" class="mt-1 text-sm md:text-base text-slate-400"></p>
+          </div>
+          <span id="ana-rol" class="shrink-0 text-xs md:text-sm font-semibold rounded-full px-3 py-1 bg-violet-500/15 text-violet-300 border border-violet-500/30"></span>
+        </div>
+        <div id="uni-durum" class="mt-4 gizli rounded-2xl border px-4 py-3 text-sm"></div>
+        <div id="ana-ozet" class="mt-4"></div>
+        <button id="ana-sor" class="mt-5 w-full text-left rounded-2xl px-5 py-4 bg-slate-900 border border-slate-700 hover:border-violet-500 text-slate-400 transition">💬 Sorbi'ye bir şey sor... <span class="hidden md:inline text-slate-600">(ör. kampüse en yakın hastane nerede?)</span></button>
+        <h3 class="mt-7 mb-3 font-bold text-lg md:text-xl">Ne öğrenmek istersin?</h3>
+        <div id="kategoriler" class="grid grid-cols-2 sm:grid-cols-3 xl:grid-cols-4 gap-3 md:gap-4"></div>
+      </div>
+      <button id="arti" title="Kendi sorunu sor"
+        class="md:hidden absolute right-5 bottom-24 w-16 h-16 rounded-full text-4xl font-light grid place-items-center z-10
+               bg-gradient-to-br from-fuchsia-500 to-violet-600 shadow-xl shadow-fuchsia-900/50 active:scale-95 transition">+</button>
+    </section>
+
+    <!-- ============ SOHBET ============ -->
+    <section id="v-sohbet" class="flex-1 flex flex-col min-h-0 gizli">
+      <header class="border-b border-slate-800 bg-slate-950/80 backdrop-blur">
+        <div class="dar flex items-center gap-3 px-4 py-3">
+          <button data-geri class="md:hidden w-10 h-10 rounded-full bg-slate-900 hover:bg-slate-800 text-xl" title="Ana sayfa">←</button>
+          <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-violet-500 to-fuchsia-500 grid place-items-center">💬</div>
+          <div class="flex-1 min-w-0"><p class="font-bold leading-tight">Sorbi</p><p id="sohbet-uni" class="text-xs text-slate-400 truncate"></p></div>
+          <button id="yeni-sohbet" class="text-xs rounded-full px-3 py-1.5 bg-slate-900 border border-slate-700 hover:border-violet-500">Yeni sohbet</button>
+        </div>
+      </header>
+      <div id="mesaj-kaydir" class="flex-1 overflow-y-auto scroll-ince">
+        <div id="mesajlar" class="dar px-4 py-5 flex flex-col gap-3"></div>
+      </div>
+      <div class="border-t border-slate-800 bg-slate-950">
+        <form id="form-soru" class="dar flex gap-2 px-3 py-3">
+          <input id="soru" autocomplete="off" maxlength="600" placeholder="Sorunu yaz..." class="girdi flex-1 min-w-0" />
+          <button id="gonder" class="rounded-2xl px-5 font-bold bg-gradient-to-r from-violet-500 to-fuchsia-500 disabled:opacity-40">➤</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ ÖĞRENCİ: ARAÇLARIM ============ -->
+    <section id="v-araclar" class="flex-1 overflow-y-auto scroll-ince gizli">
+      <div class="dar px-5 md:px-8 pt-6 md:pt-10 pb-28 md:pb-12">
+        <h2 class="text-2xl md:text-3xl font-extrabold">Araçlarım</h2>
+        <p class="text-sm text-slate-400">Sadece sana özel, sadece öğrenci kimliğinde görünür.</p>
+        <div class="grid grid-cols-2 p-1 rounded-2xl bg-slate-900 border border-slate-800 my-4">
+          <button data-arac="devam" class="arac-sekme py-2 rounded-xl text-sm font-semibold">📒 Devamsızlık</button>
+          <button data-arac="agno" class="arac-sekme py-2 rounded-xl text-sm font-semibold">🧮 Ortalama</button>
+        </div>
+        <div id="arac-devam"></div>
+        <div id="arac-agno" class="gizli"></div>
+      </div>
+    </section>
+
+    <!-- ============ AKADEMİSYEN: KAPI DURUMUM ============ -->
+    <section id="v-durum" class="flex-1 overflow-y-auto scroll-ince gizli">
+      <div class="dar px-5 md:px-8 pt-6 md:pt-10 pb-28 md:pb-12">
+        <h2 class="text-2xl md:text-3xl font-extrabold">Kapı Durumum</h2>
+        <p class="text-sm text-slate-400">Öğrenciler "Hocam Nerede?" ekranında bunu görür. Kapına boşuna gelmesinler.</p>
+        <div id="durum-icerik" class="mt-4"></div>
+      </div>
+    </section>
+
+    <!-- ============ HOCAM NEREDE? ============ -->
+    <section id="v-hocalar" class="flex-1 overflow-y-auto scroll-ince gizli">
+      <div class="icerik px-5 md:px-10 pt-6 md:pt-10 pb-28 md:pb-12">
+        <div class="flex items-center gap-3"><button data-geri class="md:hidden w-10 h-10 rounded-full bg-slate-900 hover:bg-slate-800 text-xl">←</button>
+          <div><h2 class="text-2xl md:text-3xl font-extrabold">Hocam Nerede?</h2><p id="hocalar-uni" class="text-sm text-slate-400"></p></div></div>
+        <input id="hoca-ara" placeholder="İsim, bölüm ya da ofis ara..." class="girdi mt-4 md:max-w-md" />
+        <div id="hocalar-liste" class="grid md:grid-cols-2 gap-3 mt-4"></div>
+      </div>
+    </section>
+
+    <!-- ============ PERSONEL PANELİ ============ -->
+    <section id="v-panel" class="flex-1 overflow-y-auto scroll-ince gizli">
+      <div class="icerik px-5 md:px-10 pt-6 md:pt-10 pb-28 md:pb-12">
+        <h2 class="text-2xl md:text-3xl font-extrabold">Personel Paneli</h2>
+        <p id="panel-uni" class="text-sm text-slate-400"></p>
+        <div id="panel-sekmeler" class="flex gap-2 overflow-x-auto scroll-ince py-3 -mx-1 px-1"></div>
+        <div id="panel-icerik"></div>
+      </div>
+    </section>
+
+    <!-- ============ AYARLAR ============ -->
+    <section id="v-ayarlar" class="flex-1 overflow-y-auto scroll-ince gizli">
+      <div class="dar px-5 md:px-8 pt-6 md:pt-10 pb-28 md:pb-12">
+        <h2 class="text-2xl md:text-3xl font-extrabold">Ayarlar</h2>
+        <div class="mt-4 flex items-center gap-3 kart">
+          <div id="avatar" class="w-14 h-14 rounded-2xl bg-gradient-to-br from-cyan-400 to-violet-500 grid place-items-center text-2xl font-black shrink-0"></div>
+          <div class="min-w-0"><p id="ayar-ad-baslik" class="font-bold truncate"></p><p id="ayar-eposta" class="text-sm text-slate-400 truncate"></p></div>
+        </div>
+        <form id="form-profil" class="mt-5 kart space-y-3">
+          <p class="font-bold">Profil</p>
+          <p class="text-xs text-slate-500">Bölüm ve sınıf bilgisini Sorbi cevaplarını sana göre uyarlamak için kullanır.</p>
+          <input name="ad" maxlength="80" class="girdi" placeholder="Ad Soyad" />
+          <div class="grid grid-cols-3 gap-2">
+            <input name="bolum" maxlength="80" class="girdi col-span-2" placeholder="Bölüm / birim" />
+            <input name="sinif" maxlength="20" class="girdi" placeholder="Sınıf" />
+          </div>
+          <button class="w-full rounded-2xl py-3 font-semibold bg-slate-800 hover:bg-slate-700">Profili Kaydet</button>
+        </form>
+
+        <h3 class="mt-6 font-bold">Kimliklerim</h3>
+        <p class="text-xs text-slate-500">Doğrulanmış kimliklerin arasında serbestçe geçebilirsin.</p>
+        <div id="kimlikler" class="mt-2 space-y-2"></div>
+
+        <h3 class="mt-6 font-bold">Üniversite / alan değiştir</h3>
+        <form id="form-kimlik" class="mt-2 space-y-3 kart">
+          <input name="universite" list="uni-liste" autocomplete="off" class="girdi" placeholder="Üniversite" />
+          <div class="rol-secici grid grid-cols-3 gap-2" data-form="ayar"></div>
+          <p id="kimlik-ipucu" class="text-xs text-slate-400"></p>
+          <input name="kod" autocomplete="off" placeholder="Doğrulama kodu" class="girdi uppercase tracking-widest gizli" />
+          <button class="w-full rounded-2xl py-3 font-bold bg-gradient-to-r from-violet-500 to-fuchsia-500 hover:brightness-110">Geçiş Yap</button>
+          <p id="kimlik-mesaj" class="text-center text-sm"></p>
+        </form>
+        <details class="mt-6 kart text-sm text-slate-400">
+          <summary class="cursor-pointer font-semibold text-slate-200">🔒 Neden doğrulama var?</summary>
+          <p class="mt-2">Personel paneli Sorbi'nin herkese söyleyeceği bilgiyi değiştirebilir (soruları cevaplar, kampüs bilgisi ekler/siler, kaynak öğretir, kod üretir) ve öğrencilerin sorularını görür. Akademisyen kimliği bir hocanın adına "odamdayım / derste" durumu yayınlar. Bu yüzden:</p>
+          <ul class="mt-2 list-disc pl-5 space-y-1"><li>Herkes e-postasını 6 haneli kodla doğrular.</li><li>Akademisyenler kurum e-postasıyla (ör. @pau.edu.tr) kodsuz doğrulanır.</li><li>İdari personel yetkisini sadece mevcut personelin ürettiği tek kullanımlık kod verir.</li></ul>
+        </details>
+        <button id="cikis" class="mt-6 w-full rounded-2xl py-3 font-semibold text-rose-300 bg-rose-500/10 border border-rose-500/30 hover:bg-rose-500/20">Çıkış Yap</button>
+      </div>
+    </section>
+
+    <!-- ============ TELEFON ALT MENÜ ============ -->
+    <nav id="alt-menu" class="gizli md:hidden absolute bottom-0 inset-x-0 border-t border-slate-800 bg-slate-950/95 backdrop-blur px-2 pt-2 pb-[max(.6rem,env(safe-area-inset-bottom))] z-20">
+      <div id="menu-butonlar" class="flex justify-around text-xs"></div>
+    </nav>
+
+    <div id="bildirim" class="gizli absolute top-4 left-4 right-4 md:left-auto md:w-96 z-50 rounded-2xl px-4 py-3 text-sm font-medium shadow-xl"></div>
+
+    <div id="onay" class="gizli absolute inset-0 z-40 bg-black/60 backdrop-blur-sm grid place-items-center p-6">
+      <div class="kart w-full max-w-xs text-center">
+        <p id="onay-mesaj" class="font-semibold"></p>
+        <div class="grid grid-cols-2 gap-2 mt-4">
+          <button id="onay-hayir" class="rounded-xl py-2.5 bg-slate-800 font-semibold">Vazgeç</button>
+          <button id="onay-evet" class="rounded-xl py-2.5 bg-rose-500 font-semibold">Evet</button>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+<datalist id="uni-liste"></datalist>
+<script src="/static/app.js"></script>
+</body>
+</html>

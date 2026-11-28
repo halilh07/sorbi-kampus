@@ -1,0 +1,30 @@
+SORBİ KAMPÜS - DEMO HESAPLARI
+=============================
+
+Bu hesaplar sunum/deneme içindir. E-posta ve kimlik doğrulaması YAPILMIŞ olarak gelir:
+giriş yapınca doğrulama kodu sorulmaz, doğrudan ana sayfa açılır.
+
+Üniversite: Pamukkale Üniversitesi
+Ortak şifre: sorbi123
+
+1) ÖĞRENCİ
+   E-posta : ogrenci@demo.sorbi
+   Şifre   : sorbi123
+   Görür   : Araçlarım (devamsızlık takibi, ortalama hesaplama), Hocam Nerede?, sohbet
+
+2) AKADEMİSYEN
+   E-posta : akademisyen@demo.sorbi
+   Şifre   : sorbi123
+   Görür   : Kapı Durumum, Meslektaşlarım, akademik kısayollar, sohbet
+
+3) İDARİ PERSONEL
+   E-posta : personel@demo.sorbi
+   Şifre   : sorbi123
+   Görür   : Personel Paneli (bekleyen sorular, kampüs bilgisi, veri kaynakları,
+             doğrulama kodu üretme, istatistikler), sohbet
+
+Hesaplar veritabanında yoksa (ör. proje yeni indirildiyse) proje klasöründe şunu çalıştır:
+
+    .venv\Scripts\python.exe -m app.demo_hesaplar
+
+Not: Bunlar sadece yerel demo hesaplarıdır. Gerçek kullanımda silinmelidir.

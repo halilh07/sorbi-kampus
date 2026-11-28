@@ -1,0 +1,557 @@
+{
+ "Abdullah Gül Üniversitesi": [
+  "agu.edu.tr"
+ ],
+ "Adana Alparslan Türkeş Bilim ve Teknoloji Üniversitesi": [
+  "atu.edu.tr"
+ ],
+ "Adıyaman Üniversitesi": [
+  "adiyaman.edu.tr"
+ ],
+ "Afyon Kocatepe Üniversitesi": [
+  "aku.edu.tr"
+ ],
+ "Afyonkarahisar Sağlık Bilimleri Üniversitesi": [
+  "afsu.edu.tr"
+ ],
+ "Ağrı İbrahim Çeçen Üniversitesi": [
+  "agri.edu.tr"
+ ],
+ "Akdeniz Üniversitesi": [
+  "akdeniz.edu.tr"
+ ],
+ "Aksaray Üniversitesi": [
+  "aksaray.edu.tr"
+ ],
+ "Alanya Alaaddin Keykubat Üniversitesi": [
+  "alanya.edu.tr"
+ ],
+ "Altınbaş Üniversitesi": [
+  "altinbas.edu.tr"
+ ],
+ "Amasya Üniversitesi": [
+  "amasya.edu.tr"
+ ],
+ "Anadolu Üniversitesi": [
+  "anadolu.edu.tr"
+ ],
+ "Ankara Bilim Üniversitesi": [
+  "ankarabilim.edu.tr"
+ ],
+ "Ankara Hacı Bayram Veli Üniversitesi": [
+  "hacibayram.edu.tr"
+ ],
+ "Ankara Medipol Üniversitesi": [
+  "ankaramedipol.edu.tr"
+ ],
+ "Ankara Sosyal Bilimler Üniversitesi": [
+  "asbu.edu.tr"
+ ],
+ "Ankara Üniversitesi": [
+  "ankara.edu.tr"
+ ],
+ "Ankara Yıldırım Beyazıt Üniversitesi": [
+  "ybu.edu.tr"
+ ],
+ "Antalya Belek Üniversitesi": [
+  "akev.edu.tr"
+ ],
+ "Antalya Bilim Üniversitesi": [
+  "antalya.edu.tr"
+ ],
+ "Ardahan Üniversitesi": [
+  "ardahan.edu.tr"
+ ],
+ "Artvin Çoruh Üniversitesi": [
+  "artvin.edu.tr"
+ ],
+ "Atatürk Üniversitesi": [
+  "atauni.edu.tr"
+ ],
+ "Atılım Üniversitesi": [
+  "atilim.edu.tr"
+ ],
+ "Avrasya Üniversitesi": [
+  "avrasya.edu.tr"
+ ],
+ "Aydın Adnan Menderes Üniversitesi": [
+  "adu.edu.tr"
+ ],
+ "Bahçeşehir Üniversitesi": [
+  "bahcesehir.edu.tr"
+ ],
+ "Balıkesir Üniversitesi": [
+  "balikesir.edu.tr"
+ ],
+ "Bandırma Onyedi Eylül Üniversitesi": [
+  "bandirma.edu.tr"
+ ],
+ "Bartın Üniversitesi": [
+  "bartin.edu.tr"
+ ],
+ "Başkent Üniversitesi": [
+  "baskent.edu.tr"
+ ],
+ "Batman Üniversitesi": [
+  "batman.edu.tr"
+ ],
+ "Bayburt Üniversitesi": [
+  "bayburt.edu.tr"
+ ],
+ "Beykoz Üniversitesi": [
+  "beykoz.edu.tr"
+ ],
+ "Bilecik Şeyh Edebali Üniversitesi": [
+  "bilecik.edu.tr"
+ ],
+ "Bilkent Üniversitesi": [
+  "bilkent.edu.tr"
+ ],
+ "Bingöl Üniversitesi": [
+  "bingol.edu.tr"
+ ],
+ "Biruni Üniversitesi": [
+  "biruni.edu.tr"
+ ],
+ "Bitlis Eren Üniversitesi": [
+  "bitliseren.edu.tr"
+ ],
+ "Boğaziçi Üniversitesi": [
+  "bogazici.edu.tr",
+  "boun.edu.tr"
+ ],
+ "Bolu Abant İzzet Baysal Üniversitesi": [
+  "ibu.edu.tr"
+ ],
+ "Burdur Mehmet Akif Ersoy Üniversitesi": [
+  "mehmetakif.edu.tr"
+ ],
+ "Bursa Teknik Üniversitesi": [
+  "btu.edu.tr"
+ ],
+ "Bursa Uludağ Üniversitesi": [
+  "uludag.edu.tr"
+ ],
+ "Çağ Üniversitesi": [
+  "cag.edu.tr"
+ ],
+ "Çanakkale Onsekiz Mart Üniversitesi": [
+  "comu.edu.tr"
+ ],
+ "Çankaya Üniversitesi": [
+  "cankaya.edu.tr"
+ ],
+ "Çankırı Karatekin Üniversitesi": [
+  "karatekin.edu.tr"
+ ],
+ "Çukurova Üniversitesi": [
+  "cu.edu.tr"
+ ],
+ "Doğuş Üniversitesi": [
+  "dogus.edu.tr"
+ ],
+ "Dokuz Eylül Üniversitesi": [
+  "deu.edu.tr"
+ ],
+ "Düzce Üniversitesi": [
+  "duzce.edu.tr"
+ ],
+ "Ege Üniversitesi": [
+  "ege.edu.tr"
+ ],
+ "Erciyes Üniversitesi": [
+  "erciyes.edu.tr"
+ ],
+ "Erzincan Binali Yıldırım Üniversitesi": [
+  "ebyu.edu.tr"
+ ],
+ "Erzurum Teknik Üniversitesi": [
+  "erzurum.edu.tr"
+ ],
+ "Eskişehir Osmangazi Üniversitesi": [
+  "ogu.edu.tr"
+ ],
+ "Eskişehir Teknik Üniversitesi": [
+  "eskisehir.edu.tr"
+ ],
+ "Fatih Sultan Mehmet Vakıf Üniversitesi": [
+  "fsm.edu.tr"
+ ],
+ "Fenerbahçe Üniversitesi": [
+  "fbu.edu.tr"
+ ],
+ "Fırat Üniversitesi": [
+  "firat.edu.tr"
+ ],
+ "Galatasaray Üniversitesi": [
+  "gsu.edu.tr"
+ ],
+ "Gazi Üniversitesi": [
+  "gazi.edu.tr"
+ ],
+ "Gaziantep Üniversitesi": [
+  "gantep.edu.tr",
+  "gaziantep.edu.tr"
+ ],
+ "Gebze Teknik Üniversitesi": [
+  "gtu.edu.tr"
+ ],
+ "Giresun Üniversitesi": [
+  "giresun.edu.tr"
+ ],
+ "Gümüşhane Üniversitesi": [
+  "gumushane.edu.tr"
+ ],
+ "Hacettepe Üniversitesi": [
+  "hacettepe.edu.tr"
+ ],
+ "Hakkari Üniversitesi": [
+  "hu.edu.tr"
+ ],
+ "Haliç Üniversitesi": [
+  "halic.edu.tr"
+ ],
+ "Harran Üniversitesi": [
+  "harran.edu.tr"
+ ],
+ "Hasan Kalyoncu Üniversitesi": [
+  "hku.edu.tr"
+ ],
+ "Hatay Mustafa Kemal Üniversitesi": [
+  "mku.edu.tr"
+ ],
+ "Hitit Üniversitesi": [
+  "hitit.edu.tr"
+ ],
+ "İbn Haldun Üniversitesi": [
+  "ibnhaldun.edu.tr"
+ ],
+ "Iğdır Üniversitesi": [
+  "igdir.edu.tr"
+ ],
+ "İnönü Üniversitesi": [
+  "inonu.edu.tr"
+ ],
+ "Işık Üniversitesi": [
+  "isikun.edu.tr"
+ ],
+ "İskenderun Teknik Üniversitesi": [
+  "iste.edu.tr"
+ ],
+ "Isparta Uygulamalı Bilimler Üniversitesi": [
+  "isparta.edu.tr"
+ ],
+ "İstanbul 29 Mayıs Üniversitesi": [
+  "29mayis.edu.tr"
+ ],
+ "İstanbul Arel Üniversitesi": [
+  "arel.edu.tr"
+ ],
+ "İstanbul Aydın Üniversitesi": [
+  "aydin.edu.tr"
+ ],
+ "İstanbul Bilgi Üniversitesi": [
+  "bilgi.edu.tr"
+ ],
+ "İstanbul Esenyurt Üniversitesi": [
+  "esenyurt.edu.tr"
+ ],
+ "İstanbul Gedik Üniversitesi": [
+  "gedik.edu.tr"
+ ],
+ "İstanbul Gelişim Üniversitesi": [
+  "gelisim.edu.tr"
+ ],
+ "İstanbul Kent Üniversitesi": [
+  "kent.edu.tr"
+ ],
+ "İstanbul Kültür Üniversitesi": [
+  "iku.edu.tr"
+ ],
+ "İstanbul Medeniyet Üniversitesi": [
+  "medeniyet.edu.tr"
+ ],
+ "İstanbul Medipol Üniversitesi": [
+  "medipol.edu.tr"
+ ],
+ "İstanbul Okan Üniversitesi": [
+  "okan.edu.tr"
+ ],
+ "İstanbul Rumeli Üniversitesi": [
+  "rumeli.edu.tr"
+ ],
+ "İstanbul Sabahattin Zaim Üniversitesi": [
+  "izu.edu.tr"
+ ],
+ "İstanbul Sağlık ve Teknoloji Üniversitesi": [
+  "istun.edu.tr"
+ ],
+ "İstanbul Şehir Üniversitesi": [
+  "sehir.edu.tr"
+ ],
+ "İstanbul Teknik Üniversitesi": [
+  "itu.edu.tr"
+ ],
+ "İstanbul Ticaret Üniversitesi": [
+  "ticaret.edu.tr"
+ ],
+ "İstanbul Üniversitesi": [
+  "istanbul.edu.tr"
+ ],
+ "İstanbul Yeni Yüzyıl Üniversitesi": [
+  "yeniyuzyil.edu.tr"
+ ],
+ "İstinye Üniversitesi": [
+  "istinye.edu.tr"
+ ],
+ "İzmir Bakırçay Üniversitesi": [
+  "bakircay.edu.tr"
+ ],
+ "İzmir Demokrasi Üniversitesi": [
+  "idu.edu.tr"
+ ],
+ "İzmir Ekonomi Üniversitesi": [
+  "ieu.edu.tr"
+ ],
+ "İzmir Tınaztepe Üniversitesi": [
+  "tinaztepe.edu.tr"
+ ],
+ "İzmir Yüksek Teknoloji Enstitüsü": [
+  "iyte.edu.tr"
+ ],
+ "Kadir Has Üniversitesi": [
+  "khas.edu.tr"
+ ],
+ "Kahramanmaraş İstiklal Üniversitesi": [
+  "istiklal.edu.tr"
+ ],
+ "Kahramanmaraş Sütçü İmam Üniversitesi": [
+  "ksu.edu.tr"
+ ],
+ "Kapadokya Üniversitesi": [
+  "kapadokya.edu.tr"
+ ],
+ "Karabük Üniversitesi": [
+  "karabuk.edu.tr"
+ ],
+ "Karadeniz Teknik Üniversitesi": [
+  "ktu.edu.tr"
+ ],
+ "Karamanoğlu Mehmetbey Üniversitesi": [
+  "kmu.edu.tr"
+ ],
+ "Kastamonu Üniversitesi": [
+  "kastamonu.edu.tr"
+ ],
+ "Kayseri Üniversitesi": [
+  "kayseri.edu.tr"
+ ],
+ "Kilis 7 Aralık Üniversitesi": [
+  "kilis.edu.tr"
+ ],
+ "Kırıkkale Üniversitesi": [
+  "kku.edu.tr"
+ ],
+ "Kırklareli Üniversitesi": [
+  "kirklareli.edu.tr"
+ ],
+ "Kırşehir Ahi Evran Üniversitesi": [
+  "ahievran.edu.tr"
+ ],
+ "Koç Üniversitesi": [
+  "ku.edu.tr"
+ ],
+ "Kocaeli Sağlık ve Teknoloji Üniversitesi": [
+  "kocaelisaglik.edu.tr"
+ ],
+ "Kocaeli Üniversitesi": [
+  "kocaeli.edu.tr"
+ ],
+ "Konya Gıda ve Tarım Üniversitesi": [
+  "gidatarim.edu.tr"
+ ],
+ "Konya Teknik Üniversitesi": [
+  "ktun.edu.tr"
+ ],
+ "Kütahya Sağlık Bilimleri Üniversitesi": [
+  "ksbu.edu.tr"
+ ],
+ "Lokman Hekim Üniversitesi": [
+  "lokmanhekim.edu.tr"
+ ],
+ "Malatya Turgut Özal Üniversitesi": [
+  "ozal.edu.tr"
+ ],
+ "Maltepe Üniversitesi": [
+  "maltepe.edu.tr"
+ ],
+ "Manisa Celal Bayar Üniversitesi": [
+  "cbu.edu.tr"
+ ],
+ "Mardin Artuklu Üniversitesi": [
+  "artuklu.edu.tr"
+ ],
+ "Marmara Üniversitesi": [
+  "marmara.edu.tr"
+ ],
+ "MEF Üniversitesi": [
+  "mef.edu.tr"
+ ],
+ "Mersin Üniversitesi": [
+  "mersin.edu.tr"
+ ],
+ "Mimar Sinan Güzel Sanatlar Üniversitesi": [
+  "msgsu.edu.tr"
+ ],
+ "Mudanya Üniversitesi": [
+  "mudanya.edu.tr"
+ ],
+ "Muğla Sıtkı Koçman Üniversitesi": [
+  "mu.edu.tr"
+ ],
+ "Munzur Üniversitesi": [
+  "munzur.edu.tr"
+ ],
+ "Muş Alparslan Üniversitesi": [
+  "alparslan.edu.tr"
+ ],
+ "Necmettin Erbakan Üniversitesi": [
+  "konya.edu.tr"
+ ],
+ "Nevşehir Hacı Bektaş Veli Üniversitesi": [
+  "nevsehir.edu.tr"
+ ],
+ "Niğde Ömer Halisdemir Üniversitesi": [
+  "nigde.edu.tr"
+ ],
+ "Nuh Naci Yazgan Üniversitesi": [
+  "nny.edu.tr"
+ ],
+ "Ondokuz Mayıs Üniversitesi": [
+  "omu.edu.tr"
+ ],
+ "Ordu Üniversitesi": [
+  "odu.edu.tr"
+ ],
+ "Orta Doğu Teknik Üniversitesi": [
+  "metu.edu.tr"
+ ],
+ "Osmaniye Korkut Ata Üniversitesi": [
+  "osmaniye.edu.tr"
+ ],
+ "Özyeğin Üniversitesi": [
+  "ozyegin.edu.tr"
+ ],
+ "Pamukkale Üniversitesi": [
+  "pamukkale.edu.tr",
+  "pau.edu.tr"
+ ],
+ "Piri Reis Üniversitesi": [
+  "pirireis.edu.tr"
+ ],
+ "Recep Tayyip Erdoğan Üniversitesi": [
+  "erdogan.edu.tr"
+ ],
+ "Sağlık Bilimleri Üniversitesi": [
+  "sbu.edu.tr"
+ ],
+ "Sakarya Üniversitesi": [
+  "sakarya.edu.tr"
+ ],
+ "Sakarya Uygulamalı Bilimler Üniversitesi": [
+  "subu.edu.tr"
+ ],
+ "Samsun Üniversitesi": [
+  "samsun.edu.tr"
+ ],
+ "Sanko Üniversitesi": [
+  "sanko.edu.tr"
+ ],
+ "Selahaddin Eyyubi Üniversitesi": [
+  "seu.edu.tr"
+ ],
+ "Selçuk Üniversitesi": [
+  "selcuk.edu.tr"
+ ],
+ "Siirt Üniversitesi": [
+  "siirt.edu.tr"
+ ],
+ "Sinop Üniversitesi": [
+  "sinop.edu.tr"
+ ],
+ "Sivas Bilim ve Teknoloji Üniversitesi": [
+  "sivas.edu.tr"
+ ],
+ "Sivas Cumhuriyet Üniversitesi": [
+  "cumhuriyet.edu.tr"
+ ],
+ "Şırnak Üniversitesi": [
+  "sirnak.edu.tr"
+ ],
+ "Süleyman Demirel Üniversitesi": [
+  "sdu.edu.tr"
+ ],
+ "Tarsus Üniversitesi": [
+  "tarsus.edu.tr"
+ ],
+ "TED Üniversitesi": [
+  "tedu.edu.tr"
+ ],
+ "Tekirdağ Namık Kemal Üniversitesi": [
+  "nku.edu.tr"
+ ],
+ "TOBB Ekonomi ve Teknoloji Üniversitesi": [
+  "etu.edu.tr"
+ ],
+ "Tokat Gaziosmanpaşa Üniversitesi": [
+  "gop.edu.tr"
+ ],
+ "Toros Üniversitesi": [
+  "toros.edu.tr"
+ ],
+ "Trabzon Üniversitesi": [
+  "trabzon.edu.tr"
+ ],
+ "Trakya Üniversitesi": [
+  "trakya.edu.tr"
+ ],
+ "Türk Hava Kurumu Üniversitesi": [
+  "thk.edu.tr"
+ ],
+ "Türk-Alman Üniversitesi": [
+  "tau.edu.tr"
+ ],
+ "Ufuk Üniversitesi": [
+  "ufuk.edu.tr"
+ ],
+ "Uşak Üniversitesi": [
+  "usak.edu.tr"
+ ],
+ "Üsküdar Üniversitesi": [
+  "uskudar.edu.tr"
+ ],
+ "Van Yüzüncü Yıl Üniversitesi": [
+  "yyu.edu.tr"
+ ],
+ "Yalova Üniversitesi": [
+  "yalova.edu.tr"
+ ],
+ "Yaşar Üniversitesi": [
+  "yasar.edu.tr"
+ ],
+ "Yeditepe Üniversitesi": [
+  "yeditepe.edu.tr"
+ ],
+ "Yıldız Teknik Üniversitesi": [
+  "yildiz.edu.tr"
+ ],
+ "Yozgat Bozok Üniversitesi": [
+  "bozok.edu.tr"
+ ],
+ "Yüksek İhtisas Üniversitesi": [
+  "yuksekihtisasuniversitesi.edu.tr"
+ ],
+ "Zonguldak Bülent Ecevit Üniversitesi": [
+  "beun.edu.tr"
+ ]
+}

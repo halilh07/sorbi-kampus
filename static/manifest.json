@@ -1,0 +1,13 @@
+{
+  "name": "Sorbi Kampüs",
+  "short_name": "Sorbi",
+  "description": "Üniversiten ne diyor? Madde madde cevaplayalım.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#020617",
+  "lang": "tr",
+  "icons": [
+    { "src": "/static/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

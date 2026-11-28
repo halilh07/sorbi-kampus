@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+google-genai
+groq
+chromadb
+pypdf
+httpx
+beautifulsoup4
+python-multipart
