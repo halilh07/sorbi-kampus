@@ -49,8 +49,9 @@ Gereken: Python 3.11+ ve ücretsiz bir [Gemini API anahtarı](https://aistudio.g
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 copy .env.example .env          # sonra .env içine GEMINI_API_KEY yaz
-.\.venv\Scripts\python.exe -m app.hazirla          # YÖK + örnek üniversiteleri yükler
-.\.venv\Scripts\python.exe -m app.demo_hesaplar    # demo hesapları oluşturur
+.\.venv\Scripts\python.exe -m app.hazirla               # YÖK + örnek üniversiteleri yükler
+.\.venv\Scripts\python.exe -m app.pau_kampus_verileri   # PAÜ yemekhane, kütüphane, spor saatleri + etkinlikler
+.\.venv\Scripts\python.exe -m app.demo_hesaplar         # demo hesapları oluşturur
 ```
 
 Çalıştırmak için **`baslat.bat`** dosyasına çift tıkla ya da:
