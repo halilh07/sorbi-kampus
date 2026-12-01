@@ -108,7 +108,9 @@ const ilkAd = () => (ben?.ad || "").split(" ")[0];
 const masaustu = () => window.matchMedia("(min-width: 768px)").matches;
 
 function md(metin) {
-  const satirlar = kacis(metin).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").split("\n");
+  const satirlar = kacis(metin).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>")
+    .replace(/(^|[^*])\*(?!\s)([^*\n]+?)\*(?!\*)/g, "$1<i>$2</i>")      // *italik*
+    .split("\n");
   let html = "", liste = null;
   const kapat = () => { if (liste) { html += `</${liste}>`; liste = null; } };
   for (const s of satirlar) {
